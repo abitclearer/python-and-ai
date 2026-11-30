@@ -24,6 +24,7 @@ Every episode has a colour PDF of illustrated notes and the programs shown in th
 | 16 | [Python for Loops](16-python-for-loops/README.md)<br><sub>One Item at a Time</sub> | [PDF](16-python-for-loops/16-python-for-loops.pdf) | [code](16-python-for-loops/code) |
 | 17 | [Python Nested Loops](17-python-nested-loops/README.md)<br><sub>A Loop Inside a Loop</sub> | [PDF](17-python-nested-loops/17-python-nested-loops.pdf) | [code](17-python-nested-loops/code) |
 | 18 | [Python break and continue](18-python-break-and-continue/README.md)<br><sub>Leave the Loop, or Skip Ahead</sub> | [PDF](18-python-break-and-continue/18-python-break-and-continue.pdf) | [code](18-python-break-and-continue/code) |
+| 19 | [Python Lists](19-python-lists/README.md)<br><sub>Index, Slice, Methods, Comprehensions</sub> | [PDF](19-python-lists/19-python-lists.pdf) | [code](19-python-lists/code) |
 
 ## Using the code
 
