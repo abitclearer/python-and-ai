@@ -26,6 +26,7 @@ Every episode has a colour PDF of illustrated notes and the programs shown in th
 | 18 | [Python break and continue](18-python-break-and-continue/README.md)<br><sub>Leave the Loop, or Skip Ahead</sub> | [PDF](18-python-break-and-continue/18-python-break-and-continue.pdf) | [code](18-python-break-and-continue/code) |
 | 19 | [Python Lists](19-python-lists/README.md)<br><sub>Index, Slice, Methods, Comprehensions</sub> | [PDF](19-python-lists/19-python-lists.pdf) | [code](19-python-lists/code) |
 | 20 | [Python Strings](20-python-strings/README.md)<br><sub>Index, Slice, Methods</sub> | [PDF](20-python-strings/20-python-strings.pdf) | [code](20-python-strings/code) |
+| 21 | [Python Tuples](21-python-tuples/README.md)<br><sub>Packing and Unpacking</sub> | [PDF](21-python-tuples/21-python-tuples.pdf) | [code](21-python-tuples/code) |
 
 ## Using the code
 
