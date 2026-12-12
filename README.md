@@ -28,6 +28,7 @@ Every episode has a colour PDF of illustrated notes and the programs shown in th
 | 20 | [Python Strings](20-python-strings/README.md)<br><sub>Index, Slice, Methods</sub> | [PDF](20-python-strings/20-python-strings.pdf) | [code](20-python-strings/code) |
 | 21 | [Python Tuples](21-python-tuples/README.md)<br><sub>Packing and Unpacking</sub> | [PDF](21-python-tuples/21-python-tuples.pdf) | [code](21-python-tuples/code) |
 | 22 | [Python Sets](22-python-sets/README.md)<br><sub>No Duplicates Allowed</sub> | [PDF](22-python-sets/22-python-sets.pdf) | [code](22-python-sets/code) |
+| 23 | [Python Dictionaries](23-python-dictionaries/README.md)<br><sub>Look It Up by Name</sub> | [PDF](23-python-dictionaries/23-python-dictionaries.pdf) | [code](23-python-dictionaries/code) |
 
 ## Using the code
 
